@@ -50,3 +50,28 @@ README			_python_runtime.py	bulkloader.py		endpointscfg.py		new_project_template
 RELEASE_NOTES		appcfg.py		demos			gen_protorpc.py		php			tools
 </pre>
 
+## Strange repair api_port 3009
+
+After much troubles (20 minutes) I was able to start fixamfm with this command:
+
+> sudo  dev_appserver.py app.yaml --api_port 3009 
+
+I learned on SO, about here, at the bottom, where it suggests api_port fixed it: <https://stackoverflow.com/questions/16688582/failed-to-start-devlopment-server-binderror-unable-to-find-a-consistent-port>.  
+
+This experience causes me to remember that there has always been some funny business when deploying the local dev_appserver GAE for testing and development. 
+
+During the 20 minute troubles, I also checked to see that I have the modules listed in app.yaml, these ones:
+
+* jinja2
+* markupsafe
+* lxml
+
+..and used pip to verify:
+
+sudo pip install jinja2
+sudo pip install markupsafe
+sudo pip install lxml
+
+..and I now recall how nice pip is and how nice Macports is.  
+
+The fixamfm application starts and works successfully with the original App Engine SDK for Python version 1.9.57 - 2017-07-11, found here: <https://cloud.google.com/appengine/docs/standard/python/download> on August 21 2017, eclipse day.  Yay!
