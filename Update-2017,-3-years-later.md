@@ -1,0 +1,3 @@
+# Update 2017 notes
+
+In the few years since a code update to fixamfm, Google has integrated AppEngine with a raft full of other technologies.  Surely these are good things.  The old way of managing AppEngine application construction featured **appcfg** and nowadays the *preferred* way is to use the newer [Google Cloud SDK](https://cloud.google.com/sdk/docs/overview) which features **gcloud**.  Therefore, much of the README instructions that have deployment advice use **appcfg**.  Fortunately, or not, google still provides the older AppEngine SDK that still has appcfg at the centerpiece.  You can get both kinds of SDKs at the download page: <https://cloud.google.com/appengine/docs/standard/python/download>
