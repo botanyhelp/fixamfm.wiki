@@ -56,7 +56,7 @@ After much troubles (20 minutes) I was able to start fixamfm with this command:
 
 > sudo  dev_appserver.py app.yaml --api_port 3009 
 
-I learned on SO, about here, at the bottom, where it suggests api_port fixed it: <https://stackoverflow.com/questions/16688582/failed-to-start-devlopment-server-binderror-unable-to-find-a-consistent-port>.  
+I learned on [SO](http://bit.ly/2cWbiAp), about here, at the bottom, where it suggests api_port fixed it: <https://stackoverflow.com/questions/16688582/failed-to-start-devlopment-server-binderror-unable-to-find-a-consistent-port>.  
 
 This experience causes me to remember that there has always been some funny business when deploying the local dev_appserver GAE for testing and development. 
 
